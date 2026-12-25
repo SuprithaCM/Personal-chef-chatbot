@@ -6,7 +6,7 @@ Built with LangChain, Google Gemini, Tavily Search and Gradio, and runs as a Str
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://personal-chef-chatbot.streamlit.app/)
 
-**Live demo:** https://your-app-name.streamlit.app
+**Live demo:** https://personal-chef-chatbot.streamlit.app/
 
 > You'll need your own Gemini and Tavily API keys to try it.
 > 
