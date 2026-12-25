@@ -4,6 +4,12 @@ Tell the chef what is left in your kitchen, and it searches the web for recipes 
 
 Built with LangChain, Google Gemini, Tavily Search and Gradio, and runs as a Streamlit web app or in Google Colab.
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-name.streamlit.app)
+
+**Live demo:** https://your-app-name.streamlit.app
+
+> You'll need your own Gemini and Tavily API keys to try it.
+> 
 ## Features
 
 - Recipe suggestions based on the ingredients you have
